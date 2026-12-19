@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lush Nails — JVC, Dubai | Manicure, Acrylic, SNS & Nail Art</title>
+<meta name="description" content="Lush Nails Ladies Salon, Taraf 1 Residence, Jumeirah Village Circle, Dubai. Manicure, pedicure, acrylic, SNS dip, gelish, rubber base and nail art. Book on WhatsApp +971 52 446 4729.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FFF7F2'/%3E%3Cpath d='M32 8C42 20 46 30 46 40a14 14 0 1 1-28 0c0-10 4-20 14-32z' fill='%239C5A63'/%3E%3Cpath d='M32 16v34M32 28c5-2 8-6 9-11M32 36c-5-2-8-6-9-11' stroke='%23F6D9C8' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;600;700;800&family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Manrope,Tajawal,sans-serif;background:#FFF9F5;color:#3D2A2E;overflow-x:hidden}
+[dir=rtl] body{font-family:Tajawal,Manrope,sans-serif}
+:root{--rose:#9C5A63;--deep:#7E424C;--blush:#F7E3DC;--blush2:#F3D5CC;--gold:#C08A6B;--sage:#7A8B6F;--ink:#3D2A2E}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+header{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px clamp(16px,4vw,48px);background:rgba(255,249,245,.88);backdrop-filter:blur(14px);border-bottom:1px solid #f0ddd4}
+.logo{display:flex;align-items:center;gap:11px}.logo svg{width:44px;height:44px}.logo b{white-space:nowrap;font-family:"Cormorant Garamond",serif;font-size:27px;letter-spacing:.04em;line-height:.9}.logo small{display:block;font-family:Manrope;font-size:9px;letter-spacing:.34em;color:var(--rose);font-weight:800;margin-top:3px}
+nav{display:flex;gap:26px;font-size:13px;font-weight:700}nav a:hover{color:var(--rose)}
+.hbtns{display:flex;gap:9px;align-items:center}.lang{border:1px solid #e5c9bf;background:#fff;border-radius:999px;padding:9px 15px;font-weight:800}.book{white-space:nowrap;background:var(--rose);color:#fff;border:0;border-radius:999px;padding:11px 20px;font-weight:800;box-shadow:0 10px 24px rgba(156,90,99,.28)}
+@media(max-width:820px){nav{display:none}.logo b{font-size:23px}}
+/* HERO — adapted burst selector, distinct Lush identity */
+.hero{min-height:100svh;padding:118px clamp(16px,4vw,48px) 54px;position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;background:radial-gradient(700px 500px at 85% 15%,#F9E2D8,transparent 65%),#FFF9F5;overflow:hidden}
+.hero:before{content:"LUSH";position:absolute;font-family:"Cormorant Garamond",serif;font-size:clamp(150px,24vw,340px);color:transparent;-webkit-text-stroke:1px #efd2c7;top:52px;inset-inline-end:-10px;letter-spacing:.02em;pointer-events:none}
+.eyebrow{letter-spacing:.32em;font-size:11px;font-weight:800;color:var(--rose);text-transform:uppercase}
+h1{font-family:"Cormorant Garamond",Tajawal,serif;font-weight:600;font-size:clamp(52px,7.2vw,102px);line-height:.96;margin:16px 0}h1 em{color:var(--rose)}
+.lead{font-size:17px;line-height:1.75;color:#6B4B50;max-width:540px}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0}.chip{background:#fff;border:1px solid #eed6cb;border-radius:999px;padding:9px 14px;font-size:12.5px;font-weight:700}
+.cta{display:flex;flex-wrap:wrap;gap:12px}.cta a{padding:15px 26px;border-radius:999px;font-weight:800}.cta .wa{background:#1FA855;color:#fff;box-shadow:0 12px 26px rgba(31,168,85,.28)}.cta .ghost{border:1.5px solid var(--rose);color:var(--deep);background:#fff}
+.stage{position:relative;min-height:560px;direction:ltr}
+.flood{position:absolute;inset:6% 4%;border-radius:999px 999px 28px 28px;background:linear-gradient(160deg,#F6D9C8,#E8A9A0);transition:background .6s;box-shadow:inset 0 0 0 1px #fff8,0 30px 70px rgba(156,90,99,.22)}
+.nails{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:2.2%}
+.nail{width:15%;aspect-ratio:.52;border-radius:999px 999px 999px 999px/999px 999px 180px 180px;background:linear-gradient(155deg,#fff9 0 12%,transparent 32%),var(--c,#B23A48);box-shadow:inset -8px -10px 18px #0002,inset 6px 8px 14px #fff7,0 18px 30px #7e424c33;transition:transform .5s,background .5s}
+.nail:nth-child(2){transform:translateY(-34px)}.nail:nth-child(4){transform:translateY(-34px)}.nail:nth-child(1),.nail:nth-child(5){transform:translateY(16px) scale(.9)}
+.stage:hover .nail{transform:translateY(-12px)}.stage:hover .nail:nth-child(2),.stage:hover .nail:nth-child(4){transform:translateY(-48px)}
+.orbit{position:absolute;width:92px;height:92px;border-radius:50%;background:#fff;border:6px solid #fff;box-shadow:0 16px 34px #7e424c2e;display:grid;place-items:center;text-align:center;font-size:10px;font-weight:800;letter-spacing:.08em;color:var(--deep);padding:8px;animation:float 5s ease-in-out infinite}
+.orbit.o1{top:4%;left:0}.orbit.o2{bottom:9%;right:0;animation-delay:-2s}.orbit.o3{bottom:2%;left:6%;width:76px;height:76px;animation-delay:-3.5s}
+@keyframes float{50%{transform:translateY(-12px)}}
+.selector{position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);display:flex;gap:8px;background:#fff;padding:8px;border-radius:999px;box-shadow:0 18px 40px #7e424c26;max-width:96%}
+.selector button{border:0;background:transparent;border-radius:999px;padding:10px 14px;font-size:12px;font-weight:800;white-space:nowrap}.selector button.on{background:var(--rose);color:#fff}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:104px}.stage{min-height:470px}.selector{overflow-x:auto;max-width:100%}}
+.marquee{background:var(--rose);color:#FFF3EC;overflow:hidden;padding:14px 0;font-family:"Cormorant Garamond",serif;font-size:22px;letter-spacing:.14em;white-space:nowrap}.marquee div{display:inline-block;animation:mq 26s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:clamp(64px,9vw,118px) clamp(16px,5vw,64px);max-width:1320px;margin:auto}
+h2{font-family:"Cormorant Garamond",Tajawal,serif;font-size:clamp(40px,5vw,66px);font-weight:600;line-height:1.05;margin:12px 0 14px}h2 em{color:var(--rose)}
+.sub{color:#6B4B50;line-height:1.75;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:38px}
+.card{background:#fff;border:1px solid #f0ddd4;border-radius:26px;padding:26px;transition:.3s}.card:hover{transform:translateY(-5px);box-shadow:0 22px 44px #7e424c1c}
+.card .ic{width:52px;height:62px;border-radius:999px 999px 18px 18px;background:linear-gradient(155deg,#fff9,transparent 35%),var(--c);margin-bottom:16px;box-shadow:inset -5px -7px 12px #0002}
+.card h3{font-size:18px;margin-bottom:8px}.card p{font-size:14px;line-height:1.65;color:#75565B}
+.price{margin-top:16px;font-weight:800;color:var(--deep);font-size:13px}.add{margin-top:12px;width:100%;border:1.5px solid var(--rose);color:var(--deep);background:#FFF7F2;border-radius:999px;padding:11px;font-weight:800}.add.on{background:var(--rose);color:#fff}
+.note{background:var(--blush);border-radius:18px;padding:16px 20px;margin-top:24px;font-size:14px;line-height:1.7}
+.finishes{background:linear-gradient(180deg,#FFF1EA,#FFF9F5);max-width:none}.finishes .inner{max-width:1320px;margin:auto}
+.swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;margin-top:36px}
+.sw{border-radius:120px 120px 22px 22px;min-height:230px;padding:18px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;font-weight:800;background:linear-gradient(165deg,#fff8,transparent 34%),var(--c);box-shadow:inset -12px -16px 26px #0003,0 18px 34px #7e424c22;transition:.3s}.sw:hover{transform:translateY(-7px) rotate(-1deg)}.sw small{font-weight:600;opacity:.92;line-height:1.5;margin-top:5px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.arch{min-height:480px;border-radius:999px 999px 26px 26px;background:radial-gradient(circle at 50% 28%,#fff 0 18%,transparent 19%),linear-gradient(165deg,#F6D9C8,#D99A92 60%,#9C5A63);position:relative;overflow:hidden;display:grid;place-items:center;color:#fff;text-align:center;padding:40px}
+.arch b{font-family:"Cormorant Garamond",serif;font-size:54px;font-weight:600;line-height:1}.arch p{margin-top:12px;line-height:1.7;max-width:340px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}.stat{background:#fff;border:1px solid #f0ddd4;border-radius:20px;padding:20px}.stat b{font-family:"Cormorant Garamond",serif;font-size:34px;color:var(--rose);display:block}.stat span{font-size:13px;color:#75565B;line-height:1.55;display:block;margin-top:4px}
+@media(max-width:860px){.about{grid-template-columns:1fr}.arch{min-height:380px}}
+.review{background:#fff;border:1px solid #f0ddd4;border-radius:26px;padding:28px}.review p{line-height:1.75;color:#5A3E43;font-size:15px}.review footer{margin-top:18px;font-weight:800}.review footer small{display:block;color:#97767C;font-weight:600;margin-top:3px}
+.visit{display:grid;grid-template-columns:1fr 1.15fr;gap:26px;margin-top:36px}.panel{background:#fff;border:1px solid #f0ddd4;border-radius:26px;padding:28px}
+.hours{width:100%;border-collapse:collapse;margin-top:14px}.hours td{padding:10px 0;border-bottom:1px solid #f6e6de;font-size:14.5px}.hours td:last-child{text-align:end;font-weight:800}
+iframe.map{width:100%;height:100%;min-height:380px;border:0;border-radius:26px}
+@media(max-width:860px){.visit{grid-template-columns:1fr}}
+.booking{background:var(--deep);color:#FFF3EC;max-width:none}.booking .inner{max-width:1100px;margin:auto}.booking h2 em{color:#F2C4B3}.booking .sub{color:#F3D9D2}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:34px}label{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}input,select{width:100%;margin-top:8px;padding:15px;border-radius:14px;border:0;font:inherit;background:#FFF9F5;color:var(--ink)}
+.send{grid-column:1/-1;background:#1FA855;color:#fff;border:0;border-radius:999px;padding:17px;font-weight:800;font-size:16px}
+.selected{grid-column:1/-1;background:#ffffff1c;border:1px dashed #ffffff66;border-radius:16px;padding:15px 18px;line-height:1.7;font-size:14.5px}
+details{background:#fff;border:1px solid #f0ddd4;border-radius:18px;padding:20px 24px;margin-top:12px}summary{font-weight:800;cursor:pointer}details p{margin-top:10px;line-height:1.75;color:#6B4B50;font-size:14.5px}
+footer.site{background:#2E1E22;color:#F3D9D2;padding:56px clamp(16px,5vw,64px);display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:center}
+.sticky{position:fixed;bottom:16px;inset-inline-end:16px;z-index:60;background:#1FA855;color:#fff;border-radius:999px;padding:15px 22px;font-weight:800;box-shadow:0 16px 36px #0004;display:flex;gap:9px;align-items:center}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s}.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<header>
+ <a class="logo" href="#top" aria-label="Lush Nails home">
+  <svg viewBox="0 0 64 64"><path d="M32 5C43 18 47 29 47 40a15 15 0 1 1-30 0c0-11 4-22 15-35z" fill="#9C5A63"/><path d="M32 14v38M32 27c5-2 9-6 10-12M32 36c-5-2-9-6-10-12" stroke="#F6D9C8" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
+  <span><b>Lush Nails</b><small>JVC · DUBAI</small></span></a>
+ <nav>
+  <a href="#services" data-en="Services" data-ar="الخدمات">Services</a>
+  <a href="#finishes" data-en="Finishes" data-ar="التشطيبات">Finishes</a>
+  <a href="#reviews" data-en="Reviews" data-ar="آراء العميلات">Reviews</a>
+  <a href="#visit" data-en="Visit us" data-ar="زورينا">Visit us</a>
+ </nav>
+ <div class="hbtns"><button class="lang" id="langBtn" onclick="toggleLang()">العربية</button>
+ <a class="book" href="#booking" data-en="Book now" data-ar="احجزي الآن">Book now</a></div>
+</header>
+
+<main id="top">
+<div class="hero">
+ <div>
+  <p class="eyebrow" data-en="Ladies salon · Taraf 1 Residence · JVC" data-ar="صالون سيدات · تاراف 1 ريزيدنس · قرية جميرا الدائرية">Ladies salon · Taraf 1 Residence · JVC</p>
+  <h1><span data-en="Nails that feel" data-ar="أظافر تليق">Nails that feel</span><br><em data-en="lush, every day." data-ar="بجمالك كل يوم.">lush, every day.</em></h1>
+  <p class="lead" data-en="A cosy blush-and-rose-gold nail salon in the heart of Jumeirah Village Circle — acrylic, SNS dip, gelish, rubber base and hand-painted nail art, with the friendly, detail-obsessed care clients keep coming back for." data-ar="صالون أظافر دافئ بألوان الوردي والروز جولد في قلب قرية جميرا الدائرية — أكريليك، SNS، جيليش، رابر بيس ورسم أظافر يدوي، بعناية ودودة واهتمام بالتفاصيل ترجع له العميلات دائماً.">A cosy blush-and-rose-gold nail salon in the heart of Jumeirah Village Circle — acrylic, SNS dip, gelish, rubber base and hand-painted nail art, with the friendly, detail-obsessed care clients keep coming back for.</p>
+  <div class="chips">
+   <span class="chip" data-en="Mon–Fri · 10 AM–8 PM" data-ar="الاثنين–الجمعة · 10 صباحاً–8 مساءً">Mon–Fri · 10 AM–8 PM</span>
+   <span class="chip" data-en="Sat–Sun · 10 AM–7 PM" data-ar="السبت–الأحد · 10 صباحاً–7 مساءً">Sat–Sun · 10 AM–7 PM</span>
+   <span class="chip">📍 Taraf 1 Residence, JVC</span>
+  </div>
+  <div class="cta">
+   <a class="wa" href="#booking" data-en="Book on WhatsApp" data-ar="احجزي عبر واتساب">Book on WhatsApp</a>
+   <a class="ghost" href="#services" data-en="Explore services" data-ar="استكشفي الخدمات">Explore services</a>
+  </div>
+ </div>
+ <div class="stage" aria-label="Signature finishes selector">
+  <div class="flood" id="flood"></div>
+  <div class="nails" id="nails"><i class="nail"></i><i class="nail"></i><i class="nail"></i><i class="nail"></i><i class="nail"></i></div>
+  <div class="orbit o1" data-en="SNS DIP POWDER" data-ar="بودرة SNS">SNS DIP POWDER</div>
+  <div class="orbit o2" data-en="RUBBER BASE" data-ar="رابر بيس">RUBBER BASE</div>
+  <div class="orbit o3" data-en="NAIL ART" data-ar="رسم أظافر">NAIL ART</div>
+  <div class="selector" id="selector"></div>
+ </div>
+</div>
+
+<div class="marquee" aria-hidden="true"><div id="mq"></div></div>
+
+<section id="services">
+ <p class="eyebrow" data-en="01 · Services" data-ar="01 · الخدمات">01 · Services</p>
+ <h2><span data-en="Choose your" data-ar="اختاري">Choose your</span> <em data-en="treatment" data-ar="خدمتك">treatment</em></h2>
+ <p class="sub" data-en="Tap “Add to booking” on everything you would like, then pick your date and time below — your choices travel with your WhatsApp message. Prices are confirmed by the salon on WhatsApp before your visit; nothing is charged here." data-ar="اضغطي «أضيفي للحجز» على كل خدمة تريدينها، ثم اختاري التاريخ والوقت بالأسفل — اختياراتك تصل مع رسالة الواتساب. الصالون يؤكد الأسعار عبر واتساب قبل زيارتك، ولا يتم أي دفع هنا.">Tap “Add to booking” on everything you would like, then pick your date and time below — your choices travel with your WhatsApp message. Prices are confirmed by the salon on WhatsApp before your visit; nothing is charged here.</p>
+ <div class="grid" id="serviceGrid"></div>
+ <div class="note" data-en="💬 No published price list was found for Lush Nails, so this page never guesses a price. Ask on WhatsApp and the salon will confirm the exact price for your service, length and design." data-ar="💬 لم نجد قائمة أسعار منشورة لصالون Lush Nails، لذلك هذه الصفحة لا تخمّن أي سعر. اسألي عبر واتساب وسيؤكد الصالون السعر الدقيق حسب الخدمة والطول والتصميم.">💬 No published price list was found for Lush Nails, so this page never guesses a price. Ask on WhatsApp and the salon will confirm the exact price for your service, length and design.</div>
+</section>
+
+<section class="finishes" id="finishes"><div class="inner">
+ <p class="eyebrow" data-en="02 · Finishes clients mention" data-ar="02 · تشطيبات تذكرها العميلات">02 · Finishes clients mention</p>
+ <h2><span data-en="Pick a finish," data-ar="اختاري التشطيب،">Pick a finish,</span> <em data-en="we’ll do the rest" data-ar="واتركي الباقي علينا">we’ll do the rest</em></h2>
+ <p class="sub" data-en="These are the finishes named again and again in real client reviews of this salon. Bring a photo of the look you love and ask the team what suits your nails." data-ar="هذه التشطيبات التي تتكرر في آراء عميلات حقيقية لهذا الصالون. أحضري صورة للمظهر الذي تحبينه واسألي الفريق عما يناسب أظافرك.">These are the finishes named again and again in real client reviews of this salon. Bring a photo of the look you love and ask the team what suits your nails.</p>
+ <div class="swatches" id="swatches"></div>
+</div></section>
+
+<section id="about"><div class="about">
+ <div class="arch reveal"><div><b data-en="Blush, grey & rose gold" data-ar="وردي ورمادي وروز جولد">Blush, grey &amp; rose gold</b>
+ <p data-en="“Decorated in blush pinks, greys and rose gold accents” — how a client described walking into Lush Nails. Clean, cosy and chic is the phrase that keeps coming back." data-ar="«مزيّن بالوردي والرمادي ولمسات الروز جولد» — هكذا وصفت عميلة دخولها صالون Lush Nails. نظيف ودافئ وأنيق هو الوصف المتكرر.">“Decorated in blush pinks, greys and rose gold accents” — how a client described walking into Lush Nails. Clean, cosy and chic is the phrase that keeps coming back.</p></div></div>
+ <div class="reveal">
+  <p class="eyebrow" data-en="03 · The salon" data-ar="03 · الصالون">03 · The salon</p>
+  <h2><span data-en="A little JVC gem," data-ar="جوهرة صغيرة في JVC،">A little JVC gem,</span> <em data-en="loved for years" data-ar="محبوبة منذ سنوات">loved for years</em></h2>
+  <p class="sub" data-en="Clients write about coming here for three, four, even more years — for acrylic sets that still look flawless after three weeks, rubber-overlay care that helped natural nails grow, and a team they describe as friendly, professional and absolute perfectionists." data-ar="تكتب العميلات عن المجيء هنا منذ ثلاث وأربع سنوات وأكثر — لأطقم أكريليك تبقى مثالية بعد ثلاثة أسابيع، وعناية الرابر التي ساعدت الأظافر الطبيعية على النمو، وفريق يصفنه بالودود والمحترف والدقيق جداً.">Clients write about coming here for three, four, even more years — for acrylic sets that still look flawless after three weeks, rubber-overlay care that helped natural nails grow, and a team they describe as friendly, professional and absolute perfectionists.</p>
+  <div class="stats">
+   <div class="stat"><b>4+ yrs</b><span data-en="“Been coming here for over 4 years” — Lorraine, 2023" data-ar="«آتي هنا منذ أكثر من 4 سنوات» — لورين، 2023">“Been coming here for over 4 years” — Lorraine, 2023</span></div>
+   <div class="stat"><b>3 wks</b><span data-en="Acrylic + polish pedicure “still looking flawless” after 3 weeks — CrystalBabe, 2022" data-ar="أكريليك وباديكير «ما زال مثالياً» بعد 3 أسابيع — كريستال، 2022">Acrylic + polish pedicure “still looking flawless” after 3 weeks — CrystalBabe, 2022</span></div>
+   <div class="stat"><b>SNS</b><span data-en="“The first salon I found that did SNS in Dubai” — Adele, 2020" data-ar="«أول صالون وجدته يقدم SNS في دبي» — أديل، 2020">“The first salon I found that did SNS in Dubai” — Adele, 2020</span></div>
+   <div class="stat"><b>JVC</b><span data-en="Taraf 1 Residence, Jumeirah Village Circle — your neighbourhood salon" data-ar="تاراف 1 ريزيدنس، قرية جميرا الدائرية — صالون حيّك">Taraf 1 Residence, Jumeirah Village Circle — your neighbourhood salon</span></div>
+  </div>
+ </div>
+</div></section>
+
+<section id="reviews">
+ <p class="eyebrow" data-en="04 · Real reviews" data-ar="04 · آراء حقيقية">04 · Real reviews</p>
+ <h2><span data-en="In their" data-ar="بكلمات">In their</span> <em data-en="own words" data-ar="العميلات">own words</em></h2>
+ <p class="sub" data-en="Unedited excerpts from public client reviews of Lush Nails, JVC, with names and dates as published." data-ar="مقتطفات دون تعديل من آراء عميلات منشورة عن Lush Nails في JVC، بالأسماء والتواريخ كما نُشرت.">Unedited excerpts from public client reviews of Lush Nails, JVC, with names and dates as published.</p>
+ <div class="grid" id="reviewGrid"></div>
+</section>
+
+<section id="visit">
+ <p class="eyebrow" data-en="05 · Visit us" data-ar="05 · زورينا">05 · Visit us</p>
+ <h2><span data-en="Find us in" data-ar="جدينا في">Find us in</span> <em>JVC</em></h2>
+ <div class="visit">
+  <div class="panel">
+   <h3>📍 Lush Nails Ladies Salon</h3>
+   <p style="margin-top:10px;line-height:1.75;color:#6B4B50" data-en="Taraf 1 Residence, Jumeirah Village Circle (JVC), Dubai, UAE" data-ar="تاراف 1 ريزيدنس، قرية جميرا الدائرية (JVC)، دبي، الإمارات">Taraf 1 Residence, Jumeirah Village Circle (JVC), Dubai, UAE</p>
+   <p style="margin-top:8px"><a href="tel:+971524464729" style="font-weight:800;color:var(--deep)">+971 52 446 4729</a></p>
+   <table class="hours" id="hoursTable"></table>
+   <p style="margin-top:16px"><a class="book" style="display:inline-block" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=25.059116,55.211988" data-en="Get directions" data-ar="الاتجاهات">Get directions</a></p>
+  </div>
+  <iframe class="map" title="Map — Lush Nails, Taraf 1 Residence, JVC" loading="lazy" src="https://www.google.com/maps?q=25.059116,55.211988&z=16&output=embed"></iframe>
+ </div>
+</section>
+
+<section class="booking" id="booking"><div class="inner">
+ <p class="eyebrow" style="color:#F2C4B3" data-en="06 · Booking" data-ar="06 · الحجز">06 · Booking</p>
+ <h2><span data-en="Book your" data-ar="احجزي">Book your</span> <em data-en="appointment" data-ar="موعدك">appointment</em></h2>
+ <p class="sub" data-en="Choose a service, date and time. We prepare your WhatsApp message — you press send, and the salon confirms your slot and price." data-ar="اختاري الخدمة والتاريخ والوقت. نجهّز رسالة الواتساب — تضغطين إرسال، ويؤكد الصالون موعدك والسعر.">Choose a service, date and time. We prepare your WhatsApp message — you press send, and the salon confirms your slot and price.</p>
+ <form onsubmit="return sendBooking(event)">
+  <div class="selected" id="selectedBox"></div>
+  <label><span data-en="Your name" data-ar="اسمك">Your name</span><input id="bkName" required autocomplete="name" placeholder="e.g. Sara"></label>
+  <label><span data-en="Service" data-ar="الخدمة">Service</span><select id="bkService" required></select></label>
+  <label><span data-en="Date" data-ar="التاريخ">Date</span><input id="bkDate" type="date" required></label>
+  <label><span data-en="Preferred time" data-ar="الوقت المفضل">Preferred time</span><select id="bkTime" required></select></label>
+  <label><span data-en="Notes (design, length…)" data-ar="ملاحظات (تصميم، طول…)">Notes (design, length…)</span><input id="bkNotes" placeholder="Optional"></label>
+  <button class="send" type="submit" data-en="Send booking on WhatsApp →" data-ar="إرسال الحجز عبر واتساب ←">Send booking on WhatsApp →</button>
+ </form>
+</div></section>
+
+<section id="faq">
+ <p class="eyebrow" data-en="07 · Good to know" data-ar="07 · معلومات مفيدة">07 · Good to know</p>
+ <h2><span data-en="Before you" data-ar="قبل">Before you</span> <em data-en="visit" data-ar="زيارتك">visit</em></h2>
+ <div id="faqList"></div>
+</section>
+</main>
+
+<footer class="site">
+ <a class="logo" href="#top"><svg viewBox="0 0 64 64" width="44" height="44"><path d="M32 5C43 18 47 29 47 40a15 15 0 1 1-30 0c0-11 4-22 15-35z" fill="#E8A9A0"/><path d="M32 14v38M32 27c5-2 9-6 10-12M32 36c-5-2-9-6-10-12" stroke="#2E1E22" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg><span><b style="color:#FFF3EC">Lush Nails</b><small style="color:#E8A9A0">JVC · DUBAI</small></span></a>
+ <p style="line-height:1.8;font-size:14px">Taraf 1 Residence, JVC, Dubai<br><a href="tel:+971524464729">+971 52 446 4729</a> · <span data-en="Mon–Fri 10–8 · Sat–Sun 10–7" data-ar="الاثنين–الجمعة 10–8 · السبت–الأحد 10–7">Mon–Fri 10–8 · Sat–Sun 10–7</span></p>
+ <a class="book" href="#booking" data-en="Book on WhatsApp" data-ar="احجزي عبر واتساب">Book on WhatsApp</a>
+</footer>
+<a class="sticky" href="#booking">💬 <span data-en="Book now" data-ar="احجزي الآن">Book now</span></a>
+
+<script>
+let lang='en'; const WA='971524464729';
+const T={add:{en:'Add to booking',ar:'أضيفي للحجز'},added:{en:'✓ Added — tap to remove',ar:'✓ أُضيفت — اضغطي للإزالة'},confirm:{en:'Price confirmed on WhatsApp',ar:'السعر يُؤكد عبر واتساب'},none:{en:'No service added yet — pick from Services above, or choose one service here.',ar:'لم تُضف خدمة بعد — اختاري من الخدمات أعلاه أو خدمة واحدة هنا.'},sel:{en:'Your booking includes: ',ar:'حجزك يشمل: '}};
+const looks=[
+ {en:'Classic Red',ar:'أحمر كلاسيك',c:'#B23A48',f:'linear-gradient(160deg,#F6D9C8,#E8A9A0)'},
+ {en:'French',ar:'فرنش',c:'linear-gradient(180deg,#FFFDF9 0 26%,#F3CFC0 27%)',f:'linear-gradient(160deg,#FDF0E7,#F0D3C4)'},
+ {en:'Ombré French',ar:'أومبري فرنش',c:'linear-gradient(180deg,#FFFDF9,#EFB9AC 70%,#D98E84)',f:'linear-gradient(160deg,#FBE7DC,#E9B7A8)'},
+ {en:'Blush Nude',ar:'نيود وردي',c:'#E3AFA4',f:'linear-gradient(160deg,#F9E6DC,#EBC0B2)'},
+ {en:'Rose Gold',ar:'روز جولد',c:'linear-gradient(150deg,#EFC3AC,#C08A6B 60%,#E8B79B)',f:'linear-gradient(160deg,#F7E3D2,#DFB294)'}];
+const services=[
+ {en:'Manicure',ar:'مانيكير',c:'#E3AFA4',d:{en:'Classic hand care and polish — the relaxing weekend ritual clients describe.',ar:'عناية كلاسيكية باليدين وطلاء — طقس نهاية الأسبوع المريح الذي تصفه العميلات.'}},
+ {en:'Pedicure',ar:'باديكير',c:'#D98E84',d:{en:'Foot care clients praise by name — thorough, gentle and detail-focused.',ar:'عناية بالقدمين تمدحها العميلات بالاسم — دقيقة ولطيفة ومهتمة بالتفاصيل.'}},
+ {en:'Acrylic Extensions',ar:'تركيب أكريليك',c:'#B23A48',d:{en:'Full acrylic sets — “the best sets of acrylic nails I’ve ever had”, wrote one client.',ar:'أطقم أكريليك كاملة — «أفضل أطقم أكريليك حصلت عليها» كما كتبت إحدى العميلات.'}},
+ {en:'Acrylic Refill',ar:'تعبئة أكريليك',c:'#C46A72',d:{en:'Keep your set fresh and flawless between full appointments.',ar:'حافظي على طقمك منتعشاً ومثالياً بين المواعيد الكاملة.'}},
+ {en:'SNS Dip Powder',ar:'بودرة SNS',c:'#E8B79B',d:{en:'Dip-powder colour, including ombré French — a long-time Lush speciality.',ar:'لون بودرة الغمس، بما فيه الأومبري فرنش — تخصص قديم لدى Lush.'}},
+ {en:'Gelish / Gel Polish',ar:'جيليش / طلاء جل',c:'#9C5A63',d:{en:'Glossy gel colour for hands and feet, loved for pedicures especially.',ar:'لون جل لامع لليدين والقدمين، محبوب خاصة للباديكير.'}},
+ {en:'Rubber Base / Overlay',ar:'رابر بيس / أوفرلاي',c:'#C08A6B',d:{en:'Strengthening rubber overlay clients credit with helping natural nails grow.',ar:'طبقة رابر مقوية تنسب لها العميلات مساعدة الأظافر الطبيعية على النمو.'}},
+ {en:'Nail Art',ar:'رسم أظافر',c:'#7A8B6F',d:{en:'Hand-painted designs — bring your inspiration photo; nail art is a named favourite here.',ar:'تصاميم مرسومة يدوياً — أحضري صورة الإلهام؛ رسم الأظافر مفضل معروف هنا.'}},
+ {en:'Facial',ar:'تنظيف بشرة',c:'#F0CDBB',d:{en:'Facial care recommended by clients who come for more than nails.',ar:'عناية بالبشرة توصي بها عميلات يأتين لأكثر من الأظافر.'}},
+ {en:'Waxing',ar:'إزالة شعر بالشمع',c:'#D9A08F',d:{en:'Waxing services clients describe as gentle — ask about areas and prices on WhatsApp.',ar:'خدمات شمع تصفها العميلات باللطيفة — اسألي عن المناطق والأسعار عبر واتساب.'}},
+ {en:'LVL Lashes / Lash Extensions',ar:'رفع رموش LVL / تركيب رموش',c:'#8A6A72',d:{en:'Lash lift and extensions with a consultative approach to length and look.',ar:'رفع وتركيب رموش بأسلوب استشاري حول الطول والمظهر.'}}];
+const finishes=[
+ {en:'Classic Red Acrylic',ar:'أكريليك أحمر كلاسيك',c:'#B23A48',d:{en:'“Hannah did this red set on me today and I’m obsessed.” — Caroline',ar:'«هانا عملت لي هذا الطقم الأحمر اليوم وأنا مغرمة به» — كارولين'}},
+ {en:'French',ar:'فرنش',c:'linear-gradient(180deg,#FFFDF9 0 24%,#F3CFC0 25%)',d:{en:'Clean, timeless French tips.',ar:'أطراف فرنش نظيفة وخالدة.'}},
+ {en:'Ombré French SNS',ar:'أومبري فرنش SNS',c:'linear-gradient(180deg,#FFFDF9,#EFB9AC 70%,#D98E84)',d:{en:'“SNS dipping… Ombré French nails. Plus the prices are really competitive.” — Natalie',ar:'«غمس SNS… أظافر أومبري فرنش. والأسعار تنافسية حقاً» — ناتالي'}},
+ {en:'Gelish Pedicure',ar:'باديكير جيليش',c:'#9C5A63',d:{en:'“I always go for gelish for my feet.” — Noor',ar:'«دائماً أختار الجيليش لقدميّ» — نور'}},
+ {en:'Rubber Base Hands',ar:'رابر بيس لليدين',c:'#C08A6B',d:{en:'“Rubber base for my hands.” — Noor',ar:'«رابر بيس ليديّ» — نور'}},
+ {en:'Regular Polish',ar:'طلاء عادي',c:'#E3AFA4',d:{en:'A large colour range — “really had every colour to suit your mood.”',ar:'تشكيلة ألوان واسعة — «فيها كل لون يناسب مزاجك حقاً».'}}];
+const reviews=[
+ {q:'I absolutely love this salon. I’m from the US and I’ve gotten the best sets of acrylic nails I’ve ever had here! All of these ladies are incredibly talented and really take their time to make sure your nails are perfect.',n:'Caroline',d:'31 May 2023'},
+ {q:'Been coming here for over 4 years such a lovely group of girls! Always walk out happy and satisfied',n:'Lorraine',d:'25 August 2023'},
+ {q:'I love coming to this saloon on my weekend… I do my manicure and pedicure here, i always go for gelish for my feet and rubber base for my hands. I recommend Hannah when it comes to nail art.',n:'Noor',d:'13 July 2022'},
+ {q:'A gem in JVC! Adorable ladies nail salon! Lush nails is on point, decorated in blush pinks, greys and rose gold accents… and have great staff!',n:'Kaleigh',d:'5 July 2020'},
+ {q:'Staff are fantastic, prices are good and are absolute perfectionists so the job is always done to a high standard!',n:'Brittany',d:'11 November 2020'},
+ {q:'My favourite salon in not just JVC but the whole of Dubai! … They were the first salon I found that did SNS in Dubai… the staff are all soo lovely.',n:'Adele',d:'10 October 2020'}];
+const hours=[['Monday','الاثنين','10:00 AM – 8:00 PM'],['Tuesday','الثلاثاء','10:00 AM – 8:00 PM'],['Wednesday','الأربعاء','10:00 AM – 8:00 PM'],['Thursday','الخميس','10:00 AM – 8:00 PM'],['Friday','الجمعة','10:00 AM – 8:00 PM'],['Saturday','السبت','10:00 AM – 7:00 PM'],['Sunday','الأحد','10:00 AM – 7:00 PM']];
+const faqs=[
+ {q:{en:'How much does it cost?',ar:'كم الأسعار؟'},a:{en:'Lush Nails does not publish a price list online, and clients describe prices as good, fair and competitive. Message on WhatsApp with your service and design and the salon will confirm your exact price before you visit.',ar:'لا ينشر Lush Nails قائمة أسعار عبر الإنترنت، وتصف العميلات الأسعار بأنها جيدة وعادلة وتنافسية. راسلي عبر واتساب بخدمتك وتصميمك وسيؤكد الصالون سعرك الدقيق قبل الزيارة.'}},
+ {q:{en:'Where exactly are you?',ar:'أين موقعكم بالضبط؟'},a:{en:'Taraf 1 Residence, Jumeirah Village Circle (JVC), Dubai. Use the map and “Get directions” button above.',ar:'تاراف 1 ريزيدنس، قرية جميرا الدائرية (JVC)، دبي. استخدمي الخريطة وزر «الاتجاهات» أعلاه.'}},
+ {q:{en:'What are your opening hours?',ar:'ما ساعات العمل؟'},a:{en:'Monday to Friday 10 AM–8 PM, Saturday and Sunday 10 AM–7 PM.',ar:'من الاثنين إلى الجمعة 10 صباحاً–8 مساءً، والسبت والأحد 10 صباحاً–7 مساءً.'}},
+ {q:{en:'Can I bring a design photo?',ar:'هل يمكنني إحضار صورة تصميم؟'},a:{en:'Yes — nail art is one of the things clients recommend this salon for. Send your inspiration photo on WhatsApp when you book so the team can advise.',ar:'نعم — رسم الأظافر من الأمور التي توصي العميلات بهذا الصالون من أجلها. أرسلي صورة الإلهام عبر واتساب عند الحجز لينصحك الفريق.'}}];
+const selected=new Set(); let lookIdx=0;
+function render(){
+ document.querySelectorAll('[data-en]').forEach(e=>e.textContent=e.dataset[lang]);
+ document.getElementById('langBtn').textContent=lang==='en'?'العربية':'English';
+ document.documentElement.lang=lang; document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+ // selector
+ const sel=document.getElementById('selector'); sel.innerHTML='';
+ looks.forEach((l,i)=>{const b=document.createElement('button');b.textContent=l[lang];b.className=i===lookIdx?'on':'';b.onclick=()=>{lookIdx=i;applyLook();render()};sel.appendChild(b)});
+ applyLook();
+ document.getElementById('mq').textContent=('✦ MANICURE ✦ PEDICURE ✦ ACRYLIC ✦ SNS DIP ✦ GELISH ✦ RUBBER BASE ✦ NAIL ART ✦ FACIAL ✦ WAXING ✦ LASHES ').repeat(2);
+ const g=document.getElementById('serviceGrid'); g.innerHTML='';
+ services.forEach((s,i)=>{const d=document.createElement('div');d.className='card reveal in';
+  d.innerHTML=`<div class="ic" style="--c:${s.c}"></div><h3>${s[lang]}</h3><p>${s.d[lang]}</p><p class="price">${T.confirm[lang]}</p>`;
+  const b=document.createElement('button');b.className='add'+(selected.has(i)?' on':'');b.textContent=selected.has(i)?T.added[lang]:T.add[lang];
+  b.onclick=()=>{selected.has(i)?selected.delete(i):selected.add(i);render()};d.appendChild(b);g.appendChild(d)});
+ const sw=document.getElementById('swatches'); sw.innerHTML='';
+ finishes.forEach(f=>{const d=document.createElement('div');d.className='sw';d.style.setProperty('--c',f.c);d.innerHTML=`<span>${f[lang]}</span><small>${f.d[lang]}</small>`;sw.appendChild(d)});
+ const rg=document.getElementById('reviewGrid'); rg.innerHTML='';
+ reviews.forEach(r=>{const d=document.createElement('div');d.className='review reveal in';d.innerHTML=`<p>“${r.q}”</p><footer>${r.n}<small>${r.d} · ${lang==='en'?'Public client review':'رأي عميلة منشور'}</small></footer>`;rg.appendChild(d)});
+ document.getElementById('hoursTable').innerHTML=hours.map(h=>`<tr><td>${lang==='en'?h[0]:h[1]}</td><td dir="ltr">${h[2]}</td></tr>`).join('');
+ document.getElementById('faqList').innerHTML=faqs.map(f=>`<details><summary>${f.q[lang]}</summary><p>${f.a[lang]}</p></details>`).join('');
+ const bs=document.getElementById('bkService'); const cur=bs.value;
+ bs.innerHTML=services.map((s,i)=>`<option value="${i}">${s[lang]}</option>`).join(''); if(cur)bs.value=cur;
+ document.getElementById('selectedBox').textContent=selected.size?T.sel[lang]+[...selected].map(i=>services[i][lang]).join(' · '):T.none[lang];
+}
+function applyLook(){const l=looks[lookIdx];document.getElementById('flood').style.background=l.f;
+ document.querySelectorAll('.nail').forEach(n=>n.style.setProperty('--c',l.c));}
+function toggleLang(){lang=lang==='en'?'ar':'en';render()}
+(function(){const t=document.getElementById('bkTime');for(let h=10;h<20;h++){['00','30'].forEach(m=>{if(h===19&&m==='30')return;const o=document.createElement('option');const hr=h>12?h-12:h;o.textContent=`${hr}:${m} ${h>=12?'PM':'AM'}`;t.appendChild(o)})}
+ const d=document.getElementById('bkDate');d.min=new Date().toISOString().slice(0,10);})();
+function sendBooking(e){e.preventDefault();
+ const name=document.getElementById('bkName').value.trim();
+ const svc=selected.size?[...selected].map(i=>services[i].en).join(', '):services[+document.getElementById('bkService').value].en;
+ const date=document.getElementById('bkDate').value, time=document.getElementById('bkTime').value, notes=document.getElementById('bkNotes').value.trim();
+ let msg=`Hello Lush Nails! I'd like to book an appointment.\nName: ${name}\nService: ${svc}\nDate: ${date}\nPreferred time: ${time}`+(notes?`\nNotes: ${notes}`:'')+`\nPlease confirm availability and the price. Thank you!`;
+ window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,'_blank');return false}
+render();
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')));document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
+</script>
+</body></html>
